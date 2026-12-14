@@ -1,0 +1,112 @@
+{
+ "name": "SheenWoodLeatherSofa",
+ "size": [
+  2.726,
+  1.117,
+  0.923
+ ],
+ "materials": [
+  {
+   "name": "Brown",
+   "role": "primary",
+   "color": [
+    0.4304877817630768,
+    0.2551017105579376,
+    0.14626500010490417,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "Brown_albedo.png",
+   "normal": "Brown_normal.png",
+   "mask": "Brown_mask.png",
+   "emission": ""
+  },
+  {
+   "name": "Striped",
+   "role": "keep",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "Striped_albedo.png",
+   "normal": "Striped_normal.png",
+   "mask": "Striped_mask.png",
+   "emission": ""
+  },
+  {
+   "name": "Paisley",
+   "role": "keep",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "Paisley_albedo.png",
+   "normal": "Paisley_normal.png",
+   "mask": "Paisley_mask.png",
+   "emission": ""
+  },
+  {
+   "name": "Frame_Fabric",
+   "role": "keep",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "Frame_Fabric_albedo.png",
+   "normal": "Frame_Fabric_normal.png",
+   "mask": "Frame_Fabric_mask.png",
+   "emission": ""
+  },
+  {
+   "name": "Frame",
+   "role": "secondary",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "Frame_albedo.png",
+   "normal": "Frame_normal.png",
+   "mask": "Frame_mask.png",
+   "emission": ""
+  },
+  {
+   "name": "Fringe",
+   "role": "keep",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.19999999999999996,
+   "alpha": "BLEND",
+   "albedo": "Fringe_albedo.png",
+   "normal": "Fringe_normal.png",
+   "mask": "",
+   "emission": ""
+  }
+ ]
+}

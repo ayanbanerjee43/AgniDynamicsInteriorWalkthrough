@@ -1,0 +1,35 @@
+# Normalise line endings for text files
+* text=auto
+
+# Unity YAML files: smart merge, keep LF
+*.unity      text eol=lf merge=unityyamlmerge
+*.prefab     text eol=lf merge=unityyamlmerge
+*.asset      text eol=lf merge=unityyamlmerge
+*.mat        text eol=lf merge=unityyamlmerge
+*.meta       text eol=lf merge=unityyamlmerge
+*.controller text eol=lf merge=unityyamlmerge
+*.anim       text eol=lf merge=unityyamlmerge
+*.lighting   text eol=lf merge=unityyamlmerge
+
+# Code
+*.cs      text diff=csharp
+*.shader  text
+*.hlsl    text
+*.py      text
+*.html    text
+*.md      text
+
+# Binary art (never diff or convert)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.tga  binary
+*.psd  binary
+*.exr  binary
+*.hdr  binary
+*.fbx  binary
+*.ttf  binary
+*.otf  binary
+*.mp4  binary
+*.wav  binary
+*.mp3  binary

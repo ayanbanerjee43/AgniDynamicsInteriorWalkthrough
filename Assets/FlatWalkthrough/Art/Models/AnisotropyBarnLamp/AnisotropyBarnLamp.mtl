@@ -1,0 +1,9 @@
+newmtl Lamp_Glass
+Kd 0.8 0.8 0.8
+
+newmtl Lamp_Filament
+Kd 0.8 0.8 0.8
+
+newmtl Lamp_Metal
+Kd 0.8 0.8 0.8
+

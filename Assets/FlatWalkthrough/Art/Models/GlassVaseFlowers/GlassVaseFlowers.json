@@ -1,0 +1,61 @@
+{
+ "name": "GlassVaseFlowers",
+ "size": [
+  0.217,
+  0.203,
+  0.142
+ ],
+ "materials": [
+  {
+   "name": "GlassTransmission",
+   "role": "glass",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "",
+   "normal": "",
+   "mask": "",
+   "emission": ""
+  },
+  {
+   "name": "Flowers",
+   "role": "leaf",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "MASK",
+   "albedo": "Flowers_albedo.png",
+   "normal": "Flowers_normal.png",
+   "mask": "Flowers_mask.png",
+   "emission": ""
+  },
+  {
+   "name": "GlassAlpha",
+   "role": "glass",
+   "color": [
+    0.15,
+    0.15,
+    0.15,
+    0.3
+   ],
+   "metallic": 0.0,
+   "smoothness": 1.0,
+   "alpha": "BLEND",
+   "albedo": "",
+   "normal": "",
+   "mask": "",
+   "emission": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "name": "DiffuseTransmissionPlant",
+ "size": [
+  1.122,
+  1.346,
+  1.052
+ ],
+ "materials": [
+  {
+   "name": "base",
+   "role": "primary",
+   "color": [
+    0.2961794435977936,
+    0.2269795536994934,
+    0.16462182998657227,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "alpha": "OPAQUE",
+   "albedo": "base_albedo.png",
+   "normal": "base_normal.png",
+   "mask": "",
+   "emission": "base_emission.png"
+  },
+  {
+   "name": "leaves",
+   "role": "leaf",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "alpha": "MASK",
+   "albedo": "leaves_albedo.png",
+   "normal": "leaves_normal.png",
+   "mask": "",
+   "emission": ""
+  }
+ ]
+}

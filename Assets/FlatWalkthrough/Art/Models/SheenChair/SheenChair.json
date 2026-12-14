@@ -1,0 +1,61 @@
+{
+ "name": "SheenChair",
+ "size": [
+  0.827,
+  0.686,
+  0.57
+ ],
+ "materials": [
+  {
+   "name": "metal",
+   "role": "keep",
+   "color": [
+    0.28,
+    0.26,
+    0.23,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.7,
+   "alpha": "OPAQUE",
+   "albedo": "",
+   "normal": "",
+   "mask": "",
+   "emission": ""
+  },
+  {
+   "name": "wood_Brown",
+   "role": "secondary",
+   "color": [
+    0.14,
+    0.07,
+    0.01,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "wood_Brown_albedo.png",
+   "normal": "",
+   "mask": "wood_Brown_mask.png",
+   "emission": ""
+  },
+  {
+   "name": "fabric_Mystere_Mango_Velvet",
+   "role": "primary",
+   "color": [
+    0.8262345790863037,
+    0.032749954611063004,
+    0.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.19999999999999996,
+   "alpha": "OPAQUE",
+   "albedo": "fabric_Mystere_Mango_Velvet_albedo.png",
+   "normal": "fabric_Mystere_Mango_Velvet_normal.png",
+   "mask": "",
+   "emission": ""
+  }
+ ]
+}

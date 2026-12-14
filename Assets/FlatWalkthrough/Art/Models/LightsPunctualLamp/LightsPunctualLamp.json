@@ -1,0 +1,44 @@
+{
+ "name": "LightsPunctualLamp",
+ "size": [
+  1.127,
+  1.862,
+  0.722
+ ],
+ "materials": [
+  {
+   "name": "mat2",
+   "role": "light",
+   "color": [
+    0.43311214447021484,
+    0.3541325628757477,
+    0.29715028405189514,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "mat2_albedo.png",
+   "normal": "mat2_normal.png",
+   "mask": "mat2_mask.png",
+   "emission": "mat2_emission.png"
+  },
+  {
+   "name": "mat0",
+   "role": "secondary",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "mat0_albedo.png",
+   "normal": "mat0_normal.png",
+   "mask": "mat0_mask.png",
+   "emission": "mat0_emission.png"
+  }
+ ]
+}

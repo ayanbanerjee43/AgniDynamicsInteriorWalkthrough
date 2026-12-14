@@ -1,0 +1,9 @@
+newmtl metal
+Kd 0.8 0.8 0.8
+
+newmtl wood_Brown
+Kd 0.8 0.8 0.8
+
+newmtl fabric_Mystere_Mango_Velvet
+Kd 0.8 0.8 0.8
+

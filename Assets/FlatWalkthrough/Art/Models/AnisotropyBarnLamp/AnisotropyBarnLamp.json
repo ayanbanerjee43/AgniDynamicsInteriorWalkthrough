@@ -1,0 +1,61 @@
+{
+ "name": "AnisotropyBarnLamp",
+ "size": [
+  0.191,
+  0.255,
+  0.227
+ ],
+ "materials": [
+  {
+   "name": "Lamp_Glass",
+   "role": "glass",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "",
+   "normal": "",
+   "mask": "",
+   "emission": ""
+  },
+  {
+   "name": "Lamp_Filament",
+   "role": "light",
+   "color": [
+    0.09,
+    0.09,
+    0.09,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.30000000000000004,
+   "alpha": "OPAQUE",
+   "albedo": "",
+   "normal": "",
+   "mask": "",
+   "emission": ""
+  },
+  {
+   "name": "Lamp_Metal",
+   "role": "secondary",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 1.0,
+   "alpha": "OPAQUE",
+   "albedo": "Lamp_Metal_albedo.png",
+   "normal": "Lamp_Metal_normal.png",
+   "mask": "Lamp_Metal_mask.png",
+   "emission": ""
+  }
+ ]
+}

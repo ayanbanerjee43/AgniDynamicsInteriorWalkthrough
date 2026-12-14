@@ -1,0 +1,9 @@
+newmtl GlassTransmission
+Kd 0.8 0.8 0.8
+
+newmtl Flowers
+Kd 0.8 0.8 0.8
+
+newmtl GlassAlpha
+Kd 0.8 0.8 0.8
+

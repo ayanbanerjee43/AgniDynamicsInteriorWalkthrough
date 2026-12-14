@@ -1,0 +1,61 @@
+{
+ "name": "GlamVelvetSofa",
+ "size": [
+  2.188,
+  0.788,
+  1.023
+ ],
+ "materials": [
+  {
+   "name": "GlamVelvetSofa_feet",
+   "role": "secondary",
+   "color": [
+    1.0,
+    0.8,
+    0.7,
+    1.0
+   ],
+   "metallic": 1.0,
+   "smoothness": 0.6,
+   "alpha": "OPAQUE",
+   "albedo": "",
+   "normal": "",
+   "mask": "",
+   "emission": ""
+  },
+  {
+   "name": "GlamVelvetSofa_fabric_navy",
+   "role": "primary",
+   "color": [
+    0.16,
+    0.22,
+    0.36,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.30000000000000004,
+   "alpha": "OPAQUE",
+   "albedo": "",
+   "normal": "GlamVelvetSofa_fabric_navy_normal.png",
+   "mask": "",
+   "emission": ""
+  },
+  {
+   "name": "GlamVelvetSofa_legs",
+   "role": "keep",
+   "color": [
+    0.02,
+    0.02,
+    0.02,
+    1.0
+   ],
+   "metallic": 0.0,
+   "smoothness": 0.6,
+   "alpha": "OPAQUE",
+   "albedo": "",
+   "normal": "",
+   "mask": "",
+   "emission": ""
+  }
+ ]
+}
